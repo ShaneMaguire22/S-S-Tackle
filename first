@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>S & S Bait and Tackle</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>🎣 S & S Bait and Tackle</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <h2>Your Local Fishing Gear Headquarters</h2>
+    <p>Live bait, top brands, and expert advice—right here in town.</p>
+    <a href="#shop" class="btn">Shop Now</a>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Welcome to S & S Bait and Tackle—your trusted local shop since 1987. We provide premium fishing gear, live bait, and the best tips for landing your next catch. Whether you're fishing local lakes or heading offshore, we’ve got what you need.</p>
+  </section>
+
+  <section id="shop">
+    <h2>Featured Products</h2>
+    <div class="products">
+      <div class="product">
+        <img src="https://via.placeholder.com/150" alt="Fishing Rod">
+        <h3>ProStrike Rod</h3>
+        <p>$89.99</p>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/150" alt="Fishing Reel">
+        <h3>WaveRunner Reel</h3>
+        <p>$69.99</p>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/150" alt="Tackle Box">
+        <h3>Deluxe Tackle Box</h3>
+        <p>$39.99</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contact-form">
+      <input type="text" placeholder="Your Name" required/>
+      <input type="email" placeholder="Your Email" required/>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p>Or stop by: 123 Bass Ln, Lakeville, VA</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 S & S Bait and Tackle. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  background-color: #f0f7f5;
+}
+
+header {
+  background-color: #003e29;
+  color: white;
+  padding: 1em 2em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1em;
+  padding: 0;
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+#hero {
+  background-image: url('https://images.unsplash.com/photo-1584452964155-6e2f1f543a70?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 4em 2em;
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #007e5e;
+  color: white;
+  padding: 0.75em 1.5em;
+  text-decoration: none;
+  margin-top: 1em;
+  border-radius: 4px;
+}
+
+section {
+  padding: 2em;
+}
+
+.products {
+  display: flex;
+  gap: 1.5em;
+  flex-wrap: wrap;
+}
+
+.product {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 1em;
+  width: 200px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  max-width: 400px;
+}
+
+input, textarea {
+  padding: 0.75em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  background-color: #007e5e;
+  color: white;
+  border: none;
+  padding: 0.75em;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+footer {
+  background-color: #003e29;
+  color: white;
+  text-align: center;
+  padding: 1em;
+}
+document.getElementById('contact-form').addEventListener('submit', function(e) {
+  e.preventDefault();
+  alert('Thanks for reaching out to S & S Bait and Tackle! We’ll get back to you soon.');
+  this.reset();
+});
